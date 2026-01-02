@@ -1,0 +1,56 @@
+# Dataset Validation Rules for Agriculture AI Project
+# This file defines all validation rules for image data collection
+
+# Allowed folders for image storage
+allowed_folders:
+  - pest_detection
+  - nutrient_deficiency
+  - yield_data
+  - drone_images
+
+# Allowed image file extensions
+allowed_extensions:
+  - jpg
+  - jpeg
+  - png
+
+# Minimum image resolution requirements
+min_resolution:
+  width: 512
+  height: 512
+
+# File naming convention
+# Format: crop_location_member_source_date_type.extension
+# Example: wheat_field1_john_dji_20260103_rgb.jpg
+naming_convention:
+  pattern: "^[a-z0-9]+_[a-z0-9]+_[a-z0-9]+_[a-z0-9]+_\\d{8}_[a-z0-9]+\\.(jpg|jpeg|png)$"
+  description: "crop_location_member_source_date_type.extension"
+  parts:
+    - name: crop
+      description: "Crop type (e.g., wheat, rice, corn)"
+      example: "wheat"
+    - name: location
+      description: "Location/field identifier"
+      example: "field1"
+    - name: member
+      description: "Team member name who collected the data"
+      example: "john"
+    - name: source
+      description: "Source/drone model (e.g., dji, parrot)"
+      example: "dji"
+    - name: date
+      description: "Date in YYYYMMDD format"
+      example: "20260103"
+    - name: type
+      description: "Image type (e.g., rgb, ndvi, thermal)"
+      example: "rgb"
+
+# Duplicate detection
+duplicate_detection:
+  enabled: true
+  method: "sha256"  # Hash algorithm for duplicate detection
+  
+# Additional validation options
+validation_options:
+  check_corruption: true  # Check if image files are corrupted
+  max_file_size_mb: 50    # Maximum file size in MB
