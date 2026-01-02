@@ -1,6 +1,6 @@
 # Agriculture AI Dataset Repository 🌾
 
-[![Dataset Validation](https://github.com/YOUR_USERNAME/YOUR_REPO/actions/workflows/validate-dataset.yml/badge.svg)](https://github.com/YOUR_USERNAME/YOUR_REPO/actions/workflows/validate-dataset.yml)
+[![Dataset Validation](https://github.com/algsoch/agri-data-template/actions/workflows/validate-dataset.yml/badge.svg)](https://github.com/algsoch/agri-data-template/actions/workflows/validate-dataset.yml)
 
 Production-ready dataset template repository for **Precision Agriculture Analytics Using Drone Imagery** project.
 
@@ -65,8 +65,8 @@ Only these folders are permitted for image storage:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
-cd YOUR_REPO
+git clone https://github.com/algsoch/agri-data-template.git
+cd agri-data-template
 ```
 
 ### 2. Install Dependencies
@@ -141,7 +141,7 @@ Every push triggers automatic validation that checks:
 - ✅ **Pass:** All checks succeeded, images are ready for use
 - ❌ **Fail:** Validation errors detected, push is blocked
 
-View validation results in the [Actions tab](https://github.com/YOUR_USERNAME/YOUR_REPO/actions).
+View validation results in the [Actions tab](https://github.com/algsoch/agri-data-template/actions).
 
 ## 📋 Validation Examples
 
@@ -233,6 +233,21 @@ python validate.py
 ```
 
 ## 👥 Team Collaboration
+
+### Adding Team Members
+
+To add collaborators:
+1. Go to **Settings** → **Collaborators and teams**
+2. Click **Add people**
+3. Enter their GitHub username
+4. Set permissions (recommended: **Write** access)
+
+**Benefits:**
+- ✅ Direct push access (no forking needed)
+- ✅ Automatic validation on their pushes
+- ✅ Can create branches and pull requests
+- ✅ Better team coordination
+- ✅ Shared repository management
 
 ### Before Pushing Images
 
